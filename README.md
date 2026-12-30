@@ -15,7 +15,6 @@ rebuildCOT 帮助对话中的 AI 做两件事：把用户还没说清楚的需�
 | 文件 | 职责 |
 | --- | --- |
 | [SKILL.md](skills/rebuild-cot/SKILL.md) | 入口：闲聊与明确任务中如何拓展理解，执行时如何提炼判断规则，以及如何试跑、修订、复用场景卡。 |
-| [CoT Map](skills/rebuild-cot/references/cot-map.md) | 编排时查阅的研究与模式索引：适用信号、前提、局限和原始论文，不是运行时配置。 |
 | [场景卡约定](skills/rebuild-cot/references/scene-card.md) | 卡片字段、[存储与命名](skills/rebuild-cot/references/scene-card.md#storage)、定版与复用规则；[编排写法](skills/rebuild-cot/references/scene-card.md#writing-rules) 规定按验收条件写卡，不凑条数、不依赖行号。 |
 | [业务周报样例](skills/rebuild-cot/references/scenes/business-weekly.yaml) | 用 `verify` 模式编成的草稿卡，仅供明确试跑，不参与自动匹配。 |
 
@@ -51,4 +50,4 @@ npx skills add https://github.com/YOUR_ORG/rebuildCOT --skill rebuild-cot -a cod
 3. **自动复用**：确认定版并让宿主能够读取后，直接说「根据这些纪要和工单，帮我给老板整理这周的进展、风险和需要拍板的事。」有适用的定版卡就自动用；也可以点名版本，或说「这次不用卡」。当前示例仍是草稿，只能明确试跑。
 4. **用反馈改卡**：「以后每条风险都写下一步和跟进人，缺了就标待确认。」AI 先改这次周报，再起草卡片修订；确认定版前，原定版继续用于自动匹配。
 
-自动匹配需要宿主先加载这个 Skill，并能读取候选定版卡；卡片在库里如何命名、修订版本如何落盘，见[卡片存储与命名](skills/rebuild-cot/references/scene-card.md#storage)。项目尚未实现网页宿主、卡片存储检索或独立路由服务，CoT Map 也只是编排参考，不是运行时配置。
+自动匹配需要宿主先加载这个 Skill，并能读取候选定版卡；卡片在库里如何命名、修订版本如何落盘，见[卡片存储与命名](skills/rebuild-cot/references/scene-card.md#storage)。项目尚未实现网页宿主、卡片存储检索或独立路由服务。

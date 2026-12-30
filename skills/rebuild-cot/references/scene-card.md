@@ -4,7 +4,7 @@
 
 卡片只编排可观察的动作：先看哪类输入、碰到分歧怎么处理、什么情况下不能给确定结论、最后交什么。步骤写结果可检验的动作，分支写「如果什么，则做什么」，而不是让模型吐出一串推理。无需给每张卡都加工具或审批环节；只有任务实际需要才写。以 [业务周报示例卡](scenes/business-weekly.yaml) 为模板，替换目标、范围、输入、步骤、规则和输出格式。
 
-`pattern_refs` 是可选的模式 ID 列表，例如 `[verify]`；只填写确实已经转成卡内动作的 [CoT Map](cot-map.md) 模式。它用于说明编排取舍，不参与执行和权限判断。未采用地图模式就省略；已有卡片不需要迁移。让 `steps`、`rules` 和 `output` 自足，地图更新不应改变旧卡执行含义。
+`pattern_refs` 是可选的标签，用一两个词记录这张卡的核验/编排方式参考了哪种做法，便于以后检索和说明编排取舍，不参与执行和权限判断。例如业务周报卡标 `verify`：起草和核验分开，关键主张对照原始材料核实，核不出来就标注矛盾、不替用户下结论——而不是让模型换个问法自己重答（缺少外部反馈的自我修订并不稳定，参见 Dhuliawala 等 2024《Chain-of-Verification Reduces Hallucination in Large Language Models》与 Huang 等 2024《Large Language Models Cannot Self-Correct Reasoning Yet》）。没有可标注的参考做法就省略这个字段；让 `steps`、`rules` 和 `output` 自足，这个标签不应改变卡的执行含义。
 
 <a id="storage"></a>
 ## 卡片存储与命名
