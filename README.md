@@ -17,6 +17,8 @@ rebuildCOT 帮助对话中的 AI 做两件事：把用户还没说清楚的需�
 | [SKILL.md](skills/rebuild-cot/SKILL.md) | 入口：闲聊与明确任务中如何拓展理解，执行时如何提炼判断规则，以及如何试跑、修订、复用场景卡。 |
 | [场景卡约定](skills/rebuild-cot/references/scene-card.md) | 卡片字段、[存储与命名](skills/rebuild-cot/references/scene-card.md#storage)、定版与复用规则；[编排写法](skills/rebuild-cot/references/scene-card.md#writing-rules) 规定按验收条件写卡，不凑条数、不依赖行号。 |
 | [业务周报样例](skills/rebuild-cot/references/scenes/business-weekly.yaml) | 用 `verify` 模式编成的草稿卡，仅供明确试跑，不参与自动匹配。 |
+| [转发型卡示例](skills/rebuild-cot/references/scenes/explain-topic.yaml) | 转发到外部方法论的草稿卡，示范如何声明转发范围和追问权归属。 |
+| [子场景写法示例](skills/rebuild-cot/references/子场景/rebuildCOT/async-code-handoff.md) | 转发后按具体意图生成的内部子场景示例；只是包内写法参考，不自动参与路由。 |
 
 ## 安装
 
