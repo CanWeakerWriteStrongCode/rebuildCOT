@@ -6,7 +6,7 @@ rebuildCOT 帮助对话中的 AI 做两件事：把用户还没说清楚的需�
 
 - **闲聊时**：把模糊的诉求（例如「最近会太多了」）拓展成几个可检验的方向，让用户自己认出真正在意哪个。
 - **任务明确时**：补上字面请求之外、会影响交付的目标、约束、取舍，直接体现在交付物里，不先铺垫一段方法论。
-- **沉淀**：验证过、可迁移的判断规则，经用户确认后写成结构化的「场景卡」（YAML），下次匹配同类任务时自动套用；临时要求和一次性业务事实只用于当次，不进卡。
+- **沉淀**：验证过、可迁移的判断规则，经用户确认后写成结构化的「场景卡」（YAML）。卡里存的是这个场景的判断方向——往哪儿发散、往哪儿收敛——不是流程；下次匹配同类任务时自动套用。临时要求和一次性业务事实只用于当次，不进卡。
 
 具体怎么做、何时追问、怎么编排判断规则，见 [SKILL.md](skills/rebuild-cot/SKILL.md)。
 
@@ -15,7 +15,7 @@ rebuildCOT 帮助对话中的 AI 做两件事：把用户还没说清楚的需�
 | 文件 | 职责 |
 | --- | --- |
 | [SKILL.md](skills/rebuild-cot/SKILL.md) | 入口：闲聊与明确任务中如何拓展理解，执行时如何提炼判断规则，以及如何试跑、修订、复用场景卡。 |
-| [场景卡约定](skills/rebuild-cot/references/scene-card.md) | 卡片字段、[存储与命名](skills/rebuild-cot/references/scene-card.md#storage)、定版与复用规则；[编排写法](skills/rebuild-cot/references/scene-card.md#writing-rules) 规定按验收条件写卡，不凑条数、不依赖行号。 |
+| [场景卡约定](skills/rebuild-cot/references/scene-card.md) | 卡片字段、[存储与命名](skills/rebuild-cot/references/scene-card.md#storage)、定版与复用规则；[方向性写法](skills/rebuild-cot/references/scene-card.md#writing-rules) 规定按方向写卡，不凑条数。 |
 | [业务周报样例](skills/rebuild-cot/references/scenes/business-weekly.yaml) | 用 `verify` 模式编成的草稿卡，仅供明确试跑，不参与自动匹配。 |
 | [转发型卡示例](skills/rebuild-cot/references/scenes/explain-topic.yaml) | 转发到外部方法论的草稿卡，示范如何声明转发范围和追问权归属。 |
 | [子场景写法示例](skills/rebuild-cot/references/子场景/rebuildCOT/async-code-handoff.md) | 转发后按具体意图生成的内部子场景示例；只是包内写法参考，不自动参与路由。 |
